@@ -1,8 +1,15 @@
-\<h1 align="center">Hi 👋, I'm Chamanthula Shiva Kumar\</h1>
+<h1 align="center">Hi 👋, I'm Chamanthula Shiva Kumar</h1>
+<h3 align="center">B.Tech CSE Graduate (2026) | Aspiring Java Full Stack Developer</h3>
 
-\<h3 align="center">B.Tech CSE Graduate (2026) | Aspiring Java Full Stack Developer\</h3>
-
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=shivakumar1031&label=Profile%20views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=shivakumar1031\&label=Profile%20views\&color=0e75b6\&style=flat)" alt="Profile Views"/>   \<a href="[https://linkedin.com/in/chamanthula-shiva-kumar3](https://linkedin.com/in/chamanthula-shiva-kumar3)">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=flat\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="mailto\:shivakumarchamanthula\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=flat\&logo=gmail\&logoColor=white)"/>   \</a> \</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=shivakumar1031&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views"/>
+  <a href="https://linkedin.com/in/chamanthula-shiva-kumar3" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:shivakumarchamanthula@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
@@ -14,7 +21,7 @@
 - 🌱 Currently learning and improving my skills in Spring Boot and backend development.
 - 🔨 Interested in building web applications and RESTful APIs.
 - 📚 Continuously learning new technologies and improving problem-solving skills.
-- 📫 Reach me at: [**shivakumarchamanthula@gmail.com**](mailto\:shivakumarchamanthula@gmail.com)
+- 📫 Reach me at: **shivakumarchamanthula@gmail.com**
 
 ---
 
@@ -22,33 +29,33 @@
 
 **Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,c](https://skillicons.dev/icons?i=java,python,c)"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,c" />
+</p>
 
 **Backend Technologies**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=spring,hibernate](https://skillicons.dev/icons?i=spring,hibernate)"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,hibernate" />
+</p>
 
 **Frontend Technologies**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
 
 **Database**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</p>
 
 **Tools & Technologies**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,postman,idea,vscode](https://skillicons.dev/icons?i=git,github,postman,idea,vscode)"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode" />
+</p>
 
 ---
 
@@ -74,25 +81,25 @@
 
 ### 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=shivakumar1031&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=shivakumar1031\&show_icons=true\&theme=tokyonight)" alt="GitHub Stats"/>
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=shivakumar1031&show_icons=true&theme=tokyonight" alt="GitHub Stats"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=shivakumar1031&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=shivakumar1031\&layout=compact\&theme=tokyonight)" alt="Top Languages"/>
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivakumar1031&layout=compact&theme=tokyonight" alt="Top Languages"/>
+</p>
 
 ---
 
 ### 🤝 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://linkedin.com/in/chamanthula-shiva-kumar3](https://linkedin.com/in/chamanthula-shiva-kumar3)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:shivakumarchamanthula\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge\&logo=gmail)"/>
-&#x20; \</a>
-\</p>
+<p align="left">
+  <a href="https://linkedin.com/in/chamanthula-shiva-kumar3" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="mailto:shivakumarchamanthula@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail"/>
+  </a>
+</p>
 
-**Thanks for visiting my profile! 😊**
+**Thanks for visiting my profile! 😊**v
